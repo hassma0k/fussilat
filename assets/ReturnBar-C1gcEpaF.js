@@ -1,1 +1,0 @@
-import{ac as i,u as c,G as o,Q as u,j as s,k as l}from"./index-B5f54aGo.js";function m(){const a=i(),e=c(),t=o();if(!a)return null;const{s:n,a:r}=u(a);return s.jsx("div",{className:"ret-bar no-print",children:s.jsxs("button",{className:"ret-btn",onClick:()=>t(`/read/${n}/${r}`),children:[s.jsx("span",{"aria-hidden":"true",children:"↩"})," العودة إلى ",l(a,e)]})})}export{m as R};
