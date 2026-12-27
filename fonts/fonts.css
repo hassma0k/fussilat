@@ -87,10 +87,3 @@
 
 /* Quran text (default): KFGQPC HAFS Uthmanic Script v2.2 by King Fahd Glorious Quran Printing Complex.
    Free to use, copy and distribute under its EULA (embedded in the font); shipped unmodified. */
-@font-face {
-  font-family: 'Uthmanic Hafs';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('./KFGQPC-UthmanicHafs-v22.ttf') format('truetype');
-}
