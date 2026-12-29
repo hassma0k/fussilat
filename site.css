@@ -372,7 +372,7 @@
   border-radius: 50%;
   border: 1.5px solid var(--accent);
   opacity: 0;
-  animation: l-tap 2.4s ease-out infinite;
+  animation: l-tap 2.4s ease-out 2;
 }
 .l-hero__sub {
   max-width: 34rem;
@@ -454,20 +454,171 @@
   font-size: 1.22rem;
   line-height: 2;
 }
-.l-chip {
-  color: var(--rci, var(--rc));
-  font-weight: 600;
-  font-size: 0.8rem;
+.l-const__set {
+  display: grid;
+  gap: 12px;
 }
-@media (max-width: 759px) {
-  .l-const__card:nth-of-type(n + 4) {
-    display: none;
+.landing button.l-chip,
+.l-const__press,
+.l-const__ctl {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 600 0.8rem/1.75 var(--ui);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.landing button.l-chip {
+  color: var(--rci, var(--rc));
+  padding: 1px 10px;
+  margin-inline-start: -4px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--rc) 9%, transparent);
+  transition: background-color 0.4s ease-in-out;
+}
+.landing button.l-chip[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--rc) 24%, transparent);
+}
+/* a finger needs more room than the words take */
+.landing button.l-chip::after,
+.l-const__ctl::after {
+  content: '';
+  position: absolute;
+  inset: -10px -6px;
+}
+.l-const__ctl::after {
+  inset: -6px;
+}
+.l-const__bar {
+  display: grid;
+  grid-template-columns: 32px 1fr 32px;
+  align-items: center;
+  margin-top: 4px;
+  visibility: hidden;
+}
+.is-live .l-const__bar {
+  visibility: visible;
+}
+.l-const__press {
+  grid-column: 2;
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding-inline: 14px;
+  color: var(--accent-ink);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+.l-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.l-const__ctl {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--accent-ink);
+}
+.l-const__ctl path {
+  display: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.l-const__ctl[data-s='pause'] .i-pause,
+.l-const__ctl[data-s='play'] .i-play,
+.l-const__ctl[data-s='again'] .i-again {
+  display: block;
+}
+.is-live .l-const__center {
+  position: relative;
+  cursor: pointer;
+}
+/* the hint: a soft line around the verse, never over it */
+.l-const__center::after {
+  content: '';
+  position: absolute;
+  inset: -7px;
+  border-radius: 22px;
+  border: 2px solid var(--accent);
+  opacity: 0;
+  pointer-events: none;
+}
+.is-hint .l-const__center::after {
+  animation: l-breathe 2.4s ease-in-out 2;
+}
+.is-hold .l-const__center::after {
+  animation-play-state: paused;
+}
+@keyframes l-breathe {
+  50% {
+    opacity: 0.55;
+  }
+}
+/* a verse comes and goes whole: opacity only, its place is kept */
+.is-live .l-const__card {
+  transition: background-color 1.2s ease-in-out, border-color 1.2s ease-in-out, box-shadow 1.2s ease-in-out;
+}
+.is-live .l-const__card figcaption {
+  transition: opacity 0.9s ease-in-out, visibility 0s;
+}
+.is-live .l-const__card blockquote {
+  transition: opacity 1.2s ease-in-out 0.4s, visibility 0s;
+}
+.is-live .l-const__curve {
+  transition: opacity 1.4s ease-in-out;
+}
+.is-live .l-const__card:not(.is-in) {
+  background-color: transparent;
+  border-color: color-mix(in srgb, var(--line) 70%, transparent);
+  border-inline-start-color: color-mix(in srgb, var(--rc) 28%, transparent);
+  box-shadow: none;
+}
+.is-live .l-const__card:not(.is-in) figcaption,
+.is-live .l-const__card:not(.is-in) blockquote {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease-in-out, visibility 0s 0.6s;
+}
+.is-live .l-const__curve:not(.is-in) {
+  opacity: 0;
+  transition-duration: 0.6s;
+}
+.l-relcard {
+  transition: opacity 1.2s ease-in-out;
+}
+.l-relcard.is-out {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .landing .l-const *,
+  .l-relcard {
+    transition: none !important;
+    animation: none !important;
+  }
+  .l-const__ctl {
+    visibility: hidden;
   }
 }
 @media (min-width: 760px) {
   .l-const {
     display: block;
     aspect-ratio: 1000 / 560;
+  }
+  .l-const__set {
+    display: contents;
   }
   .l-const__lines {
     display: block;
@@ -482,7 +633,6 @@
     stroke-width: 1.4;
     opacity: 0.85;
     stroke-dasharray: 6 7;
-    animation: l-flow 14s linear infinite;
   }
   .l-const__dot {
     fill: var(--accent);
@@ -492,15 +642,13 @@
     position: absolute;
     width: 30%;
   }
-  .l-const__center {
+  .landing .l-const__center {
+    position: absolute;
     left: 50%;
     top: 50%;
     width: 34%;
     transform: translate(-50%, -50%);
     z-index: 1;
-  }
-  .l-const__card {
-    animation: l-float 7s ease-in-out infinite;
   }
   .l-const__card--tl {
     left: 0;
@@ -931,23 +1079,7 @@
     opacity: 0;
   }
 }
-@keyframes l-flow {
-  to {
-    stroke-dashoffset: -130;
-  }
-}
-@keyframes l-float {
-  0%,
-  100% {
-    translate: 0 0;
-  }
-  50% {
-    translate: 0 -6px;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
-  .l-const__curve,
-  .l-const__card,
   .l-tap::after {
     animation: none !important;
   }

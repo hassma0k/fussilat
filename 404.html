@@ -23,7 +23,7 @@
 <link rel="preload" href="/fussilat/fonts/amiri-quran-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fussilat/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fussilat/fonts/fonts.css">
-<link rel="stylesheet" href="/fussilat/site.css">
+<link rel="stylesheet" href="/fussilat/site.css?v=2">
 </head>
 <body>
 <div class="landing">
@@ -48,14 +48,155 @@
 <ul class="l-trust" style="margin-top:18px!important" aria-label="باختصار"><li>مجاني بالكامل</li><li>بلا إعلانات ولا تتبّع</li><li>يعمل دون إنترنت</li></ul>
 </div>
 <div class="l-wrap l-hero__visual">
-<div class="l-const" role="img" aria-label="مثال: آية في الوسط، وحولها آيات من سور أخرى تبيّنها">
-<svg class="l-const__lines" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true"><path d="M500 280 C 570 280, 600 110, 690 100" class="l-const__curve" style="stroke:var(--rel-bayan);animation-delay:0s" vector-effect="non-scaling-stroke"/><path d="M500 280 C 430 280, 400 110, 310 100" class="l-const__curve" style="stroke:var(--rel-nazir);animation-delay:0.6s" vector-effect="non-scaling-stroke"/><path d="M500 280 C 570 280, 600 450, 690 460" class="l-const__curve" style="stroke:var(--rel-muqabala);animation-delay:1.2s" vector-effect="non-scaling-stroke"/><path d="M500 280 C 430 280, 400 450, 310 460" class="l-const__curve" style="stroke:var(--rel-nazir);animation-delay:1.7999999999999998s" vector-effect="non-scaling-stroke"/><circle cx="500" cy="280" r="6" class="l-const__dot"/></svg>
-<figure class="l-const__center"><span class="l-const__ref">الفاتحة ٧</span><blockquote class="quran-text">صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ</blockquote></figure>
-<figure class="l-const__card l-const__card--tr" style="--rc:var(--rel-bayan);--rci:var(--rel-bayan-ink);animation-delay:0s"><figcaption><span class="l-chip">تفصّلها وتبيّنها</span><span class="l-const__ref">النساء ٦٩</span></figcaption><blockquote class="quran-text">وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُو۟لَـٰٓئِكَ مَعَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّـٰلِحِينَ ۚ وَحَسُنَ أُو۟لَـٰٓئِكَ رَفِيقًا</blockquote></figure>
-<figure class="l-const__card l-const__card--tl" style="--rc:var(--rel-nazir);--rci:var(--rel-nazir-ink);animation-delay:0.9s"><figcaption><span class="l-chip">في معناها</span><span class="l-const__ref">الفاتحة ٦</span></figcaption><blockquote class="quran-text">ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</blockquote></figure>
-<figure class="l-const__card l-const__card--br" style="--rc:var(--rel-muqabala);--rci:var(--rel-muqabala-ink);animation-delay:1.8s"><figcaption><span class="l-chip">تقابلها</span><span class="l-const__ref">البقرة ٦</span></figcaption><blockquote class="quran-text">إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ</blockquote></figure>
-<figure class="l-const__card l-const__card--bl" style="--rc:var(--rel-nazir);--rci:var(--rel-nazir-ink);animation-delay:2.7s"><figcaption><span class="l-chip">في معناها</span><span class="l-const__ref">البقرة ٥</span></figcaption><blockquote class="quran-text">أُو۟لَـٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ</blockquote></figure>
-</div></div>
+<div class="l-const" role="group" aria-label="مثال: آية في الوسط، وحولها آيات من سور أخرى تبيّنها">
+<svg class="l-const__lines" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true"><path d="M500 280 C 570 280, 600 110, 690 100" class="l-const__curve" style="stroke:var(--rel-bayan)" vector-effect="non-scaling-stroke"/><path d="M500 280 C 430 280, 400 110, 310 100" class="l-const__curve" style="stroke:var(--rel-nazir)" vector-effect="non-scaling-stroke"/><path d="M500 280 C 570 280, 600 450, 690 460" class="l-const__curve" style="stroke:var(--rel-muqabala)" vector-effect="non-scaling-stroke"/><path d="M500 280 C 430 280, 400 450, 310 460" class="l-const__curve" style="stroke:var(--rel-nazir)" vector-effect="non-scaling-stroke"/><circle cx="500" cy="280" r="6" class="l-const__dot"/></svg>
+<figure class="l-const__center"><span class="l-const__ref">الفاتحة ٧</span><blockquote class="quran-text">صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ</blockquote>
+<div class="l-const__bar"><button type="button" class="l-const__press" aria-expanded="true" aria-controls="l-links"><span class="l-dot" aria-hidden="true"></span>اضغط على الآية</button><button type="button" class="l-const__ctl" data-s="pause" aria-label="إيقاف مؤقت"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path class="i-pause" d="M9 7v10M15 7v10"/><path class="i-play" d="M9 6.5v11l8.5-5.5z"/><path class="i-again" d="M18.5 12a6.5 6.5 0 1 1-2-4.7M17 4v3.6h-3.6"/></svg></button></div></figure>
+<div class="l-const__set" id="l-links">
+<figure class="l-const__card l-const__card--tr" data-rel="tafsil" style="--rc:var(--rel-bayan);--rci:var(--rel-bayan-ink)"><figcaption><button type="button" class="l-chip" data-rel="tafsil" aria-pressed="false">تفصّلها وتبيّنها</button><span class="l-const__ref">النساء ٦٩</span></figcaption><blockquote class="quran-text">وَمَن يُطِعِ ٱللَّهَ وَٱلرَّسُولَ فَأُو۟لَـٰٓئِكَ مَعَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّـٰلِحِينَ ۚ وَحَسُنَ أُو۟لَـٰٓئِكَ رَفِيقًا</blockquote></figure>
+<figure class="l-const__card l-const__card--tl" data-rel="maana" style="--rc:var(--rel-nazir);--rci:var(--rel-nazir-ink)"><figcaption><button type="button" class="l-chip" data-rel="maana" aria-pressed="false">في معناها</button><span class="l-const__ref">الفاتحة ٦</span></figcaption><blockquote class="quran-text">ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</blockquote></figure>
+<figure class="l-const__card l-const__card--br" data-rel="muqabil" style="--rc:var(--rel-muqabala);--rci:var(--rel-muqabala-ink)"><figcaption><button type="button" class="l-chip" data-rel="muqabil" aria-pressed="false">تقابلها</button><span class="l-const__ref">البقرة ٦</span></figcaption><blockquote class="quran-text">إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ</blockquote></figure>
+<figure class="l-const__card l-const__card--bl" data-rel="maana" style="--rc:var(--rel-nazir);--rci:var(--rel-nazir-ink)"><figcaption><button type="button" class="l-chip" data-rel="maana" aria-pressed="false">في معناها</button><span class="l-const__ref">البقرة ٥</span></figcaption><blockquote class="quran-text">أُو۟لَـٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ</blockquote></figure>
+</div></div></div>
+<script>
+;(function () {
+  var root = document.querySelector('.l-const')
+  if (!root || !root.classList || !('IntersectionObserver' in window)) return
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches
+  var all = function (q) { return [].slice.call(root.querySelectorAll(q)) }
+  var cards = all('.l-const__card')
+  var curves = all('.l-const__curve')
+  var chips = all('.l-chip')
+  var press = root.querySelector('.l-const__press')
+  var ctl = root.querySelector('.l-const__ctl')
+  var center = root.querySelector('.l-const__center')
+  var AT = [2000, 3700, 5400, 7100] // when each verse begins to appear
+  var state = 'wait' // wait, play, pause, done
+  var t = 0, last = 0, next = 0, raf = 0, only = '', timers = []
+  var inView = new Map()
+
+  function show(i, on) {
+    cards[i].classList.toggle('is-in', on)
+    curves[i].classList.toggle('is-in', on)
+  }
+  function open() { return cards.filter(function (c) { return c.classList.contains('is-in') }).length }
+  function sync() {
+    press.setAttribute('aria-expanded', open() ? 'true' : 'false')
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', only && c.dataset.rel === only ? 'true' : 'false') })
+    root.classList.toggle('is-hold', state === 'pause' || (state === 'play' && !watching()))
+    var w = state === 'done' ? 'إعادة' : state === 'pause' ? 'تشغيل' : 'إيقاف مؤقت'
+    ctl.setAttribute('aria-label', w)
+    ctl.title = w
+    ctl.dataset.s = state === 'done' ? 'again' : state === 'pause' ? 'play' : 'pause'
+  }
+  function want(test) {
+    timers.forEach(clearTimeout)
+    timers = []
+    var n = 0
+    cards.forEach(function (c, i) {
+      var on = test(c)
+      if (on && !c.classList.contains('is-in') && !still) timers.push(setTimeout(function () { show(i, true); sync() }, 350 * n++))
+      else show(i, on)
+    })
+  }
+  function tick(now) {
+    raf = 0
+    if (state !== 'play' || !watching()) return sync()
+    if (last) t += Math.min(now - last, 100)
+    last = now
+    if (next < cards.length && t >= AT[next]) {
+      if (inView.get(cards[next])) { show(next, true); next++ } else t = AT[next]
+      sync()
+    }
+    if (next >= cards.length && t > AT[3] + 1600) { state = 'done'; return sync() }
+    raf = requestAnimationFrame(tick)
+  }
+  function watching() {
+    if (document.hidden) return false
+    return !next ? inView.get(center) : inView.get(center) || cards.some(function (c) { return inView.get(c) })
+  }
+  function run() {
+    if (state === 'play' && !raf && watching()) { last = 0; raf = requestAnimationFrame(tick); sync() }
+  }
+  function start() {
+    want(function () { return false })
+    only = ''
+    t = next = 0
+    state = 'play'
+    root.classList.remove('is-hint')
+    void root.offsetWidth
+    root.classList.add('is-hint')
+    run()
+    sync()
+  }
+  function take() {
+    state = 'done'
+    root.classList.remove('is-hint')
+  }
+
+  root.classList.add('is-live')
+  if (still) state = 'done'
+  else cards.forEach(function (c, i) { show(i, false) })
+  if (still) cards.forEach(function (c, i) { show(i, true) })
+
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { inView.set(e.target, e.isIntersecting && e.intersectionRatio >= 0.45) })
+    if (state === 'wait' && inView.get(center)) setTimeout(function () { if (state === 'wait' && inView.get(center)) start() }, 400)
+    run()
+  }, { threshold: [0, 0.45, 0.6] })
+  cards.concat(center).forEach(function (c) { io.observe(c) })
+  document.addEventListener('visibilitychange', run)
+
+  ctl.addEventListener('click', function (e) {
+    e.stopPropagation()
+    if (state === 'done') return start()
+    state = state === 'pause' ? 'play' : 'pause'
+    run()
+    sync()
+  })
+  root.addEventListener('click', function (e) {
+    var chip = e.target.closest('.l-chip')
+    var card = e.target.closest('.l-const__card')
+    if (!chip && !card && !e.target.closest('.l-const__center')) return
+    if (String(getSelection())) return // selecting a verse to copy it is not a tap
+    var playing = state !== 'done'
+    take()
+    if (chip) {
+      only = only === chip.dataset.rel ? '' : chip.dataset.rel
+      want(function (c) { return !only || c.dataset.rel === only })
+    } else if (card) {
+      if (card.classList.contains('is-in')) return sync()
+      only = ''
+      want(function () { return true })
+    } else {
+      var shut = !playing && open() > 0
+      only = ''
+      want(function () { return !shut })
+    }
+    sync()
+  })
+  sync()
+})()
+document.addEventListener('DOMContentLoaded', function () {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  var rows = [].slice.call(document.querySelectorAll('.l-relcard'))
+  var wait = 0
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return
+      io.unobserve(e.target)
+      var at = Math.max(Date.now(), wait)
+      wait = at + 300
+      setTimeout(function () { e.target.classList.remove('is-out') }, at - Date.now())
+    })
+  }, { threshold: 0.2 })
+  rows.forEach(function (r) {
+    if (r.getBoundingClientRect().top < innerHeight) return
+    r.classList.add('is-out')
+    io.observe(r)
+  })
+})
+</script>
 </section>
 
 <section class="l-section l-section--tint" id="inside" aria-labelledby="in-h"><div class="l-wrap">
